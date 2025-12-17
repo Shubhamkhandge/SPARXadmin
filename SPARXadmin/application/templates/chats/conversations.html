@@ -1,0 +1,219 @@
+{% load static %}
+
+<!-- Navbar -->
+{% include 'header.html' %}
+<!-- End Navbar -->
+</div>
+
+<div class="container container-full">
+	<div class="page-wrapper has-sidebar">
+		<div class="page-sidebar bg-black">
+			<header class="sidebar-header d-xl-none">
+				<a href="/chats/messages/" class="back">
+					<i class="breadcrumb-icon fa fa-angle-left me-2"></i>Back
+				</a>
+			</header>
+			<div class="page-sidebar-section bg-black pb-3">
+				<div class="chat-search-header px-4 border-bottom">
+					<input type="text" class="form-control chat-search my-3" placeholder="Search...">
+				</div>
+				<div class="flex-grow-1 position-relative">
+					<div class="chat-contacts list-group chat-scroll py-3 ps rounded-0">
+
+						<!-- Online -->
+						<a href="/chats/conversations/" class="list-group-item list-group-item-action unread">
+							<div class="avatar avatar-online">
+								<img src="{% static 'img/jm_denis.jpg' %}" alt="..." class="avatar-img rounded-circle">
+							</div>
+							<div class="media-body d-flex flex-column justify-content-center ms-3">
+								<div class="chat-username">James Dennis</div>
+								<div class="chat-msg small">How Are You?</div>
+							</div>
+							<div class="badge badge-success d-table">5</div>
+						</a>
+
+						<!-- Offline -->
+						<a href="/chats/conversations/" class="list-group-item list-group-item-action unread">
+							<div class="avatar avatar-offline">
+								<img src="{% static 'img/chadengle.jpg' %}" alt="..." class="avatar-img rounded-circle">
+							</div>
+							<div class="media-body d-flex flex-column justify-content-center ms-3">
+								<div class="chat-username">Chad</div>
+								<div class="chat-msg small">Ok, Thanks !</div>
+							</div>
+							<div class="badge badge-success d-table">5</div>
+						</a>
+
+						<!-- Away -->
+						<a href="/chats/conversations/" class="list-group-item list-group-item-action">
+							<div class="avatar avatar-away">
+								<img src="{% static 'img/talha.jpg' %}" alt="..." class="avatar-img rounded-circle">
+							</div>
+							<div class="media-body d-flex flex-column justify-content-center ms-3">
+								<div class="chat-username">Talha</div>
+								<div class="chat-msg small">Follow up this reminder asap, quam error praesentium
+									asperiores a quidem.</div>
+							</div>
+						</a>
+
+						<!-- Offline -->
+						<a href="/chats/conversations/" class="list-group-item list-group-item-action">
+							<div class="avatar avatar-offline">
+								<img src="{% static 'img/mlane.jpg' %}" alt="..." class="avatar-img rounded-circle">
+							</div>
+							<div class="media-body d-flex flex-column justify-content-center ms-3">
+								<div class="chat-username">John Doe</div>
+								<div class="chat-msg small">Ready for the meeting today with client.</div>
+							</div>
+						</a>
+
+						<!-- Online -->
+						<a href="/chats/conversations/" class="list-group-item list-group-item-action">
+							<div class="avatar avatar-online">
+								<img src="{% static 'img/arashmil.jpg' %}" alt="..." class="avatar-img rounded-circle">
+							</div>
+							<div class="media-body d-flex flex-column justify-content-center ms-3">
+								<div class="chat-username">Arash Mil</div>
+								<div class="chat-msg small">Hi Guys, minus, aliquam porro repudiandae numquam.
+									Molestias.</div>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="page-inner page-inner-fill bg-black">
+			<div class="conversations">
+				<div class="message-header">
+					<div class="message-title">
+						<a class="btn btn-secondary btn-link" href="/chats/messages/">
+							<i class="fa fa-flip-horizontal fa-share"></i>
+						</a>
+						<div class="user ms-2">
+							<div class="avatar avatar-offline">
+								<img src="{% static 'img/chadengle.jpg' %}" alt="..."
+									class="avatar-img rounded-circle border border-white">
+							</div>
+							<div class="info-user ms-2">
+								<span class="name">Chad</span>
+								<span class="last-active">Active 2h ago</span>
+							</div>
+						</div>
+						<div class="ms-auto">
+							<button class="btn btn-secondary btn-link">
+								<i class="fa fa-user-plus"></i>
+							</button>
+							<button class="btn btn-secondary btn-link page-sidebar-toggler d-xl-none">
+								<i class="fa fa-angle-double-left"></i>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="conversations-body">
+					<div class="conversations-content bg-black">
+						<div class="message-content-wrapper">
+							<div class="message message-in">
+								<div class="avatar avatar-sm">
+									<img src="{% static 'img/chadengle.jpg' %}" alt="..."
+										class="avatar-img rounded-circle border border-white">
+								</div>
+								<div class="message-body">
+									<div class="message-content">
+										<div class="name">Chad</div>
+										<div class="content">Hello, Rian</div>
+									</div>
+									<div class="date">12.31</div>
+								</div>
+							</div>
+						</div>
+						<div class="message-content-wrapper">
+							<div class="message message-out">
+								<div class="message-body">
+									<div class="message-content">
+										<div class="content">
+											Hello, Chad
+										</div>
+									</div>
+									<div class="message-content">
+										<div class="content">
+											What's up?
+										</div>
+									</div>
+									<div class="date">12.35</div>
+								</div>
+							</div>
+						</div>
+						<div class="message-content-wrapper">
+							<div class="message message-in">
+								<div class="avatar avatar-sm">
+									<img src="{% static 'img/chadengle.jpg' %}" alt="..."
+										class="avatar-img rounded-circle border border-white">
+								</div>
+								<div class="message-body">
+									<div class="message-content">
+										<div class="name">Chad</div>
+										<div class="content">
+											Thanks
+										</div>
+									</div>
+									<div class="message-content">
+										<div class="content">
+											When is the deadline of the project we are working on ?
+										</div>
+									</div>
+									<div class="date">13.00</div>
+								</div>
+							</div>
+						</div>
+						<div class="message-content-wrapper">
+							<div class="message message-out">
+								<div class="message-body">
+									<div class="message-content">
+										<div class="content">
+											The deadline is about 2 months away
+										</div>
+									</div>
+									<div class="date">13.10</div>
+								</div>
+							</div>
+						</div>
+						<div class="message-content-wrapper">
+							<div class="message message-in">
+								<div class="avatar avatar-sm">
+									<img src="{% static 'img/chadengle.jpg' %}" alt="..."
+										class="avatar-img rounded-circle border border-white">
+								</div>
+								<div class="message-body">
+									<div class="message-content">
+										<div class="name">Chad</div>
+										<div class="content">
+											Ok, Thanks !
+										</div>
+									</div>
+									<div class="date">13.15</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="messages-form">
+					<div class="messages-form-control">
+						<input type="text" placeholder="Type here"
+							class="form-control input-pill input-solid message-input">
+					</div>
+					<div class="messages-form-tool">
+						<a href="/chats/conversations/" class="btn btn-icon btn-round btn-primary">
+							<i class="fas fa-paper-plane"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Footer -->
+{% include 'footer.html' %}
+<!-- End Footer -->
+</div>

@@ -1,0 +1,164 @@
+{% load static %}
+<footer class="footer">
+	<div class="container-fluid">
+		<nav class="pull-left">
+			<ul class="nav">
+				<li class="nav-item">
+					<a class="nav-link" href="https://www.themekita.com">
+						ThemeKita
+					</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/">
+						Help
+					</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/">
+						Licenses
+					</a>
+				</li>
+			</ul>
+		</nav>
+		<div class="copyright ms-auto">
+			2024, made with <i class="fa fa-heart heart text-danger"></i> by <a
+				href="https://www.themekita.com">ThemeKita</a>
+		</div>
+	</div>
+</footer>
+</div>
+
+<!-- Custom template | don't include it in your project! -->
+{% include 'settings.html' %}
+<!-- End Custom template -->
+</div>
+
+<!--   Core JS Files   -->
+<!-- <script data-cfasync="false" src="https://www.themekita.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script> -->
+<script src="{% static 'js/email-decode.min.js' %}"></script>
+<script src="{% static 'js/core/jquery-3.7.1.min.js' %}"></script>
+<script src="{% static 'js/core/popper.min.js' %}"></script>
+<script src="{% static 'js/core/bootstrap.min.js' %}"></script>
+
+<!-- jQuery Scrollbar -->
+<script src="{% static 'js/plugin/jquery-scrollbar/jquery.scrollbar.min.js' %}"></script>
+
+<!-- Moment JS -->
+<script src="{% static 'js/plugin/moment/moment.min.js' %}"></script>
+
+<!-- Chart JS -->
+<script src="{% static 'js/plugin/chart.js/chart.min.js' %}"></script>
+
+<!-- jQuery Sparkline -->
+<script src="{% static 'js/plugin/jquery.sparkline/jquery.sparkline.min.js' %}"></script>
+
+<!-- Chart Circle -->
+<script src="{% static 'js/plugin/chart-circle/circles.min.js' %}"></script>
+
+<!-- Datatables -->
+<script src="{% static 'js/plugin/datatables/datatables.min.js' %}"></script>
+
+<!-- Bootstrap Notify -->
+<script src="{% static 'js/plugin/bootstrap-notify/bootstrap-notify.min.js' %}"></script>
+
+<!-- jQuery Vector Maps -->
+<script src="{% static 'js/plugin/jsvectormap/jsvectormap.min.js' %}"></script>
+<script src="{% static 'js/plugin/jsvectormap/world.js' %}"></script>
+
+<!-- Dropzone -->
+<script src="{% static 'js/plugin/dropzone/dropzone.min.js' %}"></script>
+
+<!-- Fullcalendar -->
+<script src="{% static 'js/plugin/fullcalendar/fullcalendar.min.js' %}"></script>
+
+<!-- DateTimePicker -->
+<script src="{% static 'js/plugin/datepicker/bootstrap-datetimepicker.min.js' %}"></script>
+
+<!-- Bootstrap Tagsinput -->
+<script src="{% static 'js/plugin/bootstrap-tagsinput/bootstrap-tagsinput.min.js' %}"></script>
+
+<!-- jQuery Validation -->
+<script src="{% static 'js/plugin/jquery.validate/jquery.validate.min.js' %}"></script>
+
+<!-- Summernote -->
+<script src="{% static 'js/plugin/summernote/summernote-lite.min.js' %}"></script>
+
+<!-- Select2 -->
+<script src="{% static 'js/plugin/select2/select2.full.min.js' %}"></script>
+
+<!-- Sweet Alert -->
+<script src="{% static 'js/plugin/sweetalert/sweetalert.min.js' %}"></script>
+
+<!-- Owl Carousel -->
+<script src="{% static 'js/plugin/owl-carousel/owl.carousel.min.js' %}"></script>
+
+<!-- Magnific Popup -->
+<script src="{% static 'js/plugin/jquery.magnific-popup/jquery.magnific-popup.min.js' %}"></script>
+
+<!-- Kaiadmin JS -->
+<script src="{% static 'js/kaiadmin.dark.min.js' %}"></script>
+
+<!-- Kaiadmin DEMO methods, don't include it in your project! -->
+<script src="{% static 'js/setting-demo.js' %}"></script>
+<!-- <script src="{% static 'js/demo.js' %}"></script> -->
+<script>
+
+	$('#datetime').datetimepicker({
+		format: 'MM/DD/YYYY H:mm',
+	});
+	$('#datepicker').datetimepicker({
+		format: 'MM/DD/YYYY',
+	});
+	$('#timepicker').datetimepicker({
+		format: 'h:mm A',
+	});
+
+	$('#basic').select2({
+		theme: "bootstrap"
+	});
+
+	$('#multiple').select2({
+		theme: "bootstrap"
+	});
+
+	$('#multiple-states').select2({
+		theme: "bootstrap"
+	});
+
+	$('#tagsinput').tagsinput({
+		tagClass: 'badge-info'
+	});
+
+</script>
+<script>
+	$('#lineChart').sparkline([102, 109, 120, 99, 110, 105, 115], {
+		type: 'line',
+		height: '70',
+		width: '100%',
+		lineWidth: '2',
+		lineColor: '#177dff',
+		fillColor: 'rgba(23, 125, 255, 0.14)'
+	});
+
+	$('#lineChart2').sparkline([99, 125, 122, 105, 110, 124, 115], {
+		type: 'line',
+		height: '70',
+		width: '100%',
+		lineWidth: '2',
+		lineColor: '#f3545d',
+		fillColor: 'rgba(243, 84, 93, .14)'
+	});
+
+	$('#lineChart3').sparkline([105, 103, 123, 100, 95, 105, 115], {
+		type: 'line',
+		height: '70',
+		width: '100%',
+		lineWidth: '2',
+		lineColor: '#ffa534',
+		fillColor: 'rgba(255, 165, 52, .14)'
+	});
+</script>
+<script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9a58cdebdf5798f2',t:'MTc2NDMyMTc4Mw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>

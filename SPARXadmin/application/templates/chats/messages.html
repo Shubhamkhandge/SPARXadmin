@@ -1,0 +1,531 @@
+{% load static %}
+<!-- Navbar -->
+{% include 'header.html' %}
+<!-- End Navbar -->
+</div>
+<div class="container container-full">
+  <div class="page-wrapper">
+    <div class="page-navs bg-black">
+      <div class="nav-scroller">
+        <div class="nav nav-tabs nav-line nav-color-secondary">
+          <a class="nav-link active show" data-bs-toggle="tab" href="messages.html#tab1">All
+            <span class="count ms-1">(7)</span>
+          </a>
+          <a class="nav-link" data-bs-toggle="tab" href="messages.html#tab2">Starred</a>
+          <a class="nav-link" data-bs-toggle="tab" href="messages.html#tab3">Trash</a>
+        </div>
+      </div>
+    </div>
+    <div class="page-inner bg-black">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="d-flex justify-content-between">
+            <div class="d-md-inline-block">
+              <div class="input-group">
+                <span class="input-group-text bg-black">
+                  <i class="fa fa-search search-icon"></i>
+                </span>
+                <input type="text" class="form-control" aria-label="Text input with dropdown button" />
+                <div class="input-group-append">
+                  <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    Filter
+                  </button>
+                  <div class="dropdown-menu">
+                    <a class="dropdown-item" href="messages.html#">Action</a>
+                    <a class="dropdown-item" href="messages.html#">Another action</a>
+                    <a class="dropdown-item" href="messages.html#">Something else here</a>
+                    <div role="separator" class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="messages.html#">Separated link</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-success d-none d-sm-inline-block">
+              New Message
+            </button>
+          </div>
+
+          <section class="card card-list-messages mt-4">
+            <div class="list-group list-group-messages list-group-flush">
+              <div class="list-group-item unread">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star1" value="1" />
+                    <label for="star1">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-online">
+                      <img src="{% static 'img/jm_denis.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Jimmy Denis</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">How are you?</p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">16 minutes ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item unread">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star2" value="1" checked />
+                    <label for="star2">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-offline">
+                      <img src="{% static 'img/chadengle.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Chad</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">Ok, Thanks !</p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">20 minutes ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star3" value="1" />
+                    <label for="star3">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-away">
+                      <img src="{% static 'img/talha.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Talha</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Follow up this reminder asap, quam error praesentium asperiores a
+                        quidem.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star4" value="1" />
+                    <label for="star4">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-offline">
+                      <img src="{% static 'img/mlane.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">John Doe</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Ready for the meeting today with client.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star5" value="1" />
+                    <label for="star5">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-online">
+                      <img src="{% static 'img/arashmil.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Arash Mil</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Hi Guys, minus, aliquam porro repudiandae numquam. Molestias.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">3 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item unread">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star6" value="1" />
+                    <label for="star6">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-online">
+                      <img src="{% static 'img/jm_denis.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Jimmy Denis</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">How are you?</p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">16 minutes ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item unread">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star7" value="1" checked />
+                    <label for="star7">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-offline">
+                      <img src="{% static 'img/chadengle.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Chad</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">Ok, Thanks !</p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">20 minutes ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star8" value="1" />
+                    <label for="star8">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-away">
+                      <img src="{% static 'img/talha.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Talha</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Follow up this reminder asap, quam error praesentium asperiores a
+                        quidem.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star9" value="1" />
+                    <label for="star9">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-offline">
+                      <img src="{% static 'img/mlane.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">John Doe</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Ready for the meeting today with client.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-group-item read">
+                <div class="list-group-item-figure">
+                  <span class="rating rating-sm me-3">
+                    <input type="checkbox" id="star10" value="1" />
+                    <label for="star10">
+                      <span class="fa fa-star"></span>
+                    </label>
+                  </span>
+                  <a href="/chats/conversations/" class="user-avatar">
+                    <div class="avatar avatar-online">
+                      <img src="{% static 'img/arashmil.jpg' %}" alt="..." class="avatar-img rounded-circle" />
+                    </div>
+                  </a>
+                </div>
+                <div class="list-group-item-body ps-3 ps-md-4">
+                  <div class="row">
+                    <div class="col-12 col-lg-10">
+                      <h5 class="list-group-item-title">
+                        <a href="/chats/conversations/">Arash Mil</a>
+                      </h5>
+                      <p class="list-group-item-text text-truncate">
+                        Hi Guys, minus, aliquam porro repudiandae numquam. Molestias.
+                      </p>
+                    </div>
+                    <div class="col-12 col-lg-2 text-lg-end">
+                      <p class="list-group-item-text">3 days ago</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="list-group-item-figure">
+                  <div class="dropdown">
+                    <button class="btn-dropdown" data-bs-toggle="dropdown">
+                      <i class="icon-options-vertical"></i>
+                    </button>
+                    <div class="dropdown-arrow"></div>
+                    <div class="dropdown-menu dropdown-menu-right">
+                      <a href="messages.html#" class="dropdown-item">Mark as read</a>
+                      <a href="messages.html#" class="dropdown-item">Mark as unread</a>
+                      <a href="messages.html#" class="dropdown-item">Toggle star</a>
+                      <a href="messages.html#" class="dropdown-item">Trash</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="mt-1 mb-2">
+            <p class="text-muted">Showing 1 to 10 of 1,000 entries</p>
+            <ul class="pagination justify-content-center mb-5 mb-sm-0">
+              <li class="page-item disabled">
+                <a class="page-link" href="messages.html#" tabindex="-1">
+                  <i class="fa fa-angle-left"></i>
+                </a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="messages.html#">1</a>
+              </li>
+              <li class="page-item disabled">
+                <a class="page-link" href="messages.html#" tabindex="-1">...</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="messages.html#">13</a>
+              </li>
+              <li class="page-item active">
+                <a class="page-link" href="messages.html#">14</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="messages.html#">15</a>
+              </li>
+              <li class="page-item disabled">
+                <a class="page-link" href="messages.html#" tabindex="-1">...</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="messages.html#">24</a>
+              </li>
+              <li class="page-item">
+                <a class="page-link" href="messages.html#">
+                  <i class="fa fa-angle-right"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+{% include 'footer.html' %}
+<!-- End Footer -->
+</div>
